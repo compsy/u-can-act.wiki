@@ -80,7 +80,7 @@ opdracht maken voor school, bijvoorbeeld een toets leren of een spreekbeurt make
     options: likert_options
   }]
 ```
-Be sure to also copy over the lines with variable definitions to the repl.it ruby interpreter (and it should precede the `dagboek_content = ` line), otherwise it will give an error.
+Be sure to also copy over the lines with variable definitions to the repl.it ruby interpreter (and it should precede the `dagboek_content = [` line), otherwise it will give an error.
 
 Please do not add numbering in the titles of the questions themselves. I.e., don't do this:
 ```ruby
