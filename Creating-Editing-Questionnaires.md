@@ -43,7 +43,7 @@ This should show a preview of your questionnaire that is fully functional (even 
 
 A few notes
 - You can use special characters such as é ë ü and so on in the questionnaire texts. But you have to save the file in UTF-8 format. The questionnaire previewer doesn't support showing special characters right now, because of the added translation step, but they will show up in the actual questionnaire.
-- Sometimes in the questionnaire definition you see `<p class="flow-text">Some text.</p>`. The `flow-text` class is used to scale the text to the width of the window. So it tries to make text bigger on desktops and smaller on phones, rather than have one static textsize for all screen sizes. Most questionnaires will use the flow-text class everywhere, but if you have a paragraph where you think the text-size will be too large, then you can just use <p> without the flow-text class there.
+- Sometimes in the questionnaire definition you see `<p class="flow-text">Some text.</p>`. The `flow-text` class is used to scale the text to the width of the window. So it tries to make text bigger on desktops and smaller on phones, rather than have one static textsize for all screen sizes. Most questionnaires will use the flow-text class everywhere, but if you have a paragraph where you think the text-size will be too large, then you can just use `<p>` without the flow-text class there.
 - The variable `dagboek1` is a local variable. You don't need to change it to dagboek2 or something. It is overwritten for each questionnaire so it can be `dagboek1` everywhere.
 - If you have a bunch of questions that reuse the same options or labels, you can put those in a variable like this:
 ```ruby
