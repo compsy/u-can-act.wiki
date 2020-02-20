@@ -37,7 +37,7 @@ First, we need to convert the `dagboek_content` to JSON. Go to https://repl.it/l
 puts dagboek_content.to_json
 ```
 Then click the Run button, and on the right the JSON definition should appear.
-Copy this definition to the clipboard, go to http://staging-app.u-can-act.nl/questionnaire/interactive (the first time that you load this page it will take ~30 seconds to boot up the machine, after that it's instant), and paste the contents there and click 'submit'.
+Copy this definition to the clipboard, go to https://app.u-can-act.nl/questionnaire/interactive , and paste the contents there and click 'submit'.
 
 This should show a preview of your questionnaire that is fully functional (even the conditional and expandable questions should work correctly), and also, it performs some checks on the syntax of your questionnaire and will notify you of any errors found.
 
