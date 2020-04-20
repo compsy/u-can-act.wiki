@@ -66,3 +66,13 @@ change_students('0612345678',%w(061244444444 062493732 0629348732))
 q = Person.create!(first_name: 'Haha', last_name: 'Hoho', gender: 'female', mobile_phone: '0623432433', role_id: 5)
 ProtocolSubscription.create!(person: q, protocol_id: 7, state: 'active', start_date: Time.zone.parse("19-2-2018 0:00"), end_date: Time.zone.parse("9-7-2018 0:00"))
 ```
+
+
+### Resetting the data base
+
+```ruby
+Person.destroy_all
+puts "These should all be zero: #{Person.count} #{AuthUser.count} #{Response.count} #{ResponseContent.count} #{ProtocolSubscription.count} #{InvitationSet.count}"
+RedisService.del(RedisService.keys("distribution_*"))
+Questionnaire.all.each(&:recalculate_scores!)
+```
