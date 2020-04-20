@@ -71,8 +71,8 @@ ProtocolSubscription.create!(person: q, protocol_id: 7, state: 'active', start_d
 ### Resetting the data base
 
 ```ruby
-Person.destroy_all
+Person.destroy_all;nil
 puts "These should all be zero: #{Person.count} #{AuthUser.count} #{Response.count} #{ResponseContent.count} #{ProtocolSubscription.count} #{InvitationSet.count}"
 RedisService.del(RedisService.keys("distribution_*"))
-Questionnaire.all.each(&:recalculate_scores!)
+Questionnaire.all.each(&:recalculate_scores!);nil
 ```
